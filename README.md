@@ -5,7 +5,7 @@
 ![Waving](https://capsule-render.vercel.app/api?type=waving&height=200&text=Keep%20Coding%20Consistently!&fontAlign=40&fontAlignY=40&fontSize=35&color=gradient)
 
 
-### 🙇 안녕하세요, 웹 개발자 임태환입니다!
+### 🙇 안녕하세요, 개발자 임태환입니다!
 
 웹 서비스를 **설계 · 구현 · 배포 · 운영**까지 한 흐름으로 다룹니다.
 지금은 **루멘타보**에서 메이커 교육 플랫폼의 백엔드와 운영 환경(AWS, CI/CD, DB 마이그레이션)을 만들고 있습니다.
@@ -22,21 +22,19 @@
 <!-- Body -->
 
 ### 🏢 Experience
-
 #### 루멘타보 (Lumentavo) · 메이커 교육 플랫폼
 <!-- 직함과 재직 기간은 여기에 직접 적어 주세요. 예: 2026.NN ~ 현재 · 직함 -->
 메이커 스쿨(학습), 키트·부품 스토어, 커뮤니티, 보호자 연결을 한 곳에서 제공하는 교육 플랫폼입니다.
 
-**Stack** · Python(FastAPI) · PostgreSQL 17 · React/TypeScript · Docker · Nginx · AWS · GitHub Actions
+**Stack** · Python(FastAPI) · PostgreSQL 17 · React/TypeScript · Docker · Nginx · AWS · GitHub Actions · Terraform
 
 **한 일**
-- **운영 환경 구축과 이전**: 기존 호스팅 플랫폼 의존을 걷어내고 AWS(EC2 + RDS)에서 직접 운영하는 구조로 전환했습니다. 데이터 이전 도구와 컷오버 런북, 사전 리허설을 만들었습니다.
+- **운영 환경 구축과 이전**: 기존 호스팅 플랫폼 의존을 걷어내고 AWS(EC2 + RDS)에서 직접 운영하는 구조로 전환했습니다. Terraform(IaC)기반으로 인프라 일관성을 유지 중입니다.
 - **백엔드 설계**: 헥사고날 구조(ADR)로 계층 경계를 `import-linter`로 CI에서 강제하고, 권한은 PostgreSQL RLS와 유스케이스로 이중화했습니다.
 - **안전한 배포 파이프라인**: `main` 병합이 곧 배포이고, GitHub Actions OIDC로 장기 키 없이 AWS에 접근합니다. 이미지는 digest로 배포하고, 마이그레이션은 additive 여부를 자동 판정하며 사전 스냅샷을 뜹니다. 실패하면 자동으로 이전 버전으로 되돌립니다.
 - **저장소 분리와 계약 관리**: 백엔드, 프런트, 인프라를 나누고 OpenAPI 스냅샷으로 API 계약을 CI에서 검증합니다.
 - **테스트**: pgTAP(DB 권한 계약), 백엔드 단위 테스트 1,900+개, 프런트 1,000+개, Playwright E2E, 로컬에서 CI 전체를 재현하는 Local CI.
-- **스토어 기능**: 판매 상태(판매 중 / 품절 / 판매 중지) 정책 통일, 관리자 상품 관리, 쿠팡 이동 클릭 통계.
-- **개인정보를 최소화한 방문 집계**: 쿠키와 식별자 없이 일별 숫자만 저장하는 방문·상품 조회 카운터를 설계하고, 추적 거부(DNT·GPC)를 존중하도록 구현했습니다. 개인정보처리방침과 코드가 일치하는지 테스트로 검증합니다.
+- **퍼널 분석 (방문 → 상품 조회 → 쿠팡 이동)**: 사이트 방문, 상품 페이지 조회, 쿠팡 이동 클릭을 날짜별로 집계하고 관리자 화면에서 단계별 수치와 상품 조회 대비 쿠팡 이동 비율, 유입 경로(직접·검색·SNS), 많이 본 페이지·상품을 볼 수 있게 했습니다.
 
 ### 🦾 Skills
 **🧑‍💻 Languages and Frameworks**
@@ -52,6 +50,8 @@
 ![postgresql](https://img.shields.io/badge/postgresql-4169E1.svg?&style=for-the-badge&logo=postgresql&logoColor=white)
 ![mysql](https://img.shields.io/badge/mysql-4479A1.svg?&style=for-the-badge&logo=mysql&logoColor=white)
 ![elasticsearch](https://img.shields.io/badge/elasticsearch-005571.svg?&style=for-the-badge&logo=elasticsearch&logoColor=white)
+![kafka](https://img.shields.io/badge/kafka-231F20.svg?&style=for-the-badge&logo=apachekafka&logoColor=white) 
+![logstash](https://img.shields.io/badge/logstash-005571.svg?&style=for-the-badge&logo=logstash&logoColor=white)
 
 **🛠️ Infra and Tools**
 
