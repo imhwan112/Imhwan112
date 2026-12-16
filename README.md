@@ -27,8 +27,10 @@
 <!-- 회사명과 재직 기간은 여기에 직접 적어 주세요. 공개 가능 여부는 회사 보안 규정을 먼저 확인하세요. -->
 **Stack** · Kafka · Flink · Elasticsearch/OpenSearch · Logstash · MySQL · Spring Boot · React · Nginx
 
+#### CRM 솔루션 SM & SI / 웹 개발 (2024.07 ~ 2026.08)
+**Stack** · Spring · JSP · Vue · Linux
 
-#### 프리랜서 · 루멘타보 (메이커 교육 플랫폼)
+#### 프리랜서 · 루멘타보 (메이커 교육 플랫폼) (SAAS)
 <!-- 기간은 여기에 직접 적어 주세요. -->
 **Stack** · FastAPI · PostgreSQL 17 · React/TypeScript · Docker · AWS · Terraform · GitHub Actions
 
