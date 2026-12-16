@@ -5,11 +5,11 @@
 ![Waving](https://capsule-render.vercel.app/api?type=waving&height=200&text=Keep%20Coding%20Consistently!&fontAlign=40&fontAlignY=40&fontSize=35&color=gradient)
 
 
-### 🙇 안녕하세요, 개발자 임태환입니다!
+### 🙇 안녕하세요, 데이터 엔지니어이자 웹 개발자 임태환입니다!
 
-웹 서비스를 **설계 · 구현 · 배포 · 운영**까지 한 흐름으로 다룹니다.
-지금은 **루멘타보**에서 메이커 교육 플랫폼의 백엔드와 운영 환경(AWS, CI/CD, DB 마이그레이션)을 만들고 있습니다.
-데이터 구조와 권한, 배포 안전장치처럼 **한 번 정하면 오래 가는 것**을 신중하게 다루는 편입니다.
+금융권에서 **데이터 엔지니어**로 일하며, 그 위에서 돌아가는 **웹·AP 개발**도 함께 합니다.
+거래 데이터를 **수집 → 스트리밍 → 검색·분석**까지 흘려보내는 파이프라인과, 그것을 **개발계·운영계로 구축하고 운영**하는 일을 합니다.
+한 번 정하면 오래 가는 것(데이터 구조, 권한, 배포 안전장치)을 신중하게 다루는 편입니다.
 
 ## 📫 Contact 📫
 <a href="https://velog.io/@lth0112/posts">
@@ -22,22 +22,37 @@
 <!-- Body -->
 
 ### 🏢 Experience
-#### 루멘타보 (Lumentavo) · 메이커 교육 플랫폼
-<!-- 직함과 재직 기간은 여기에 직접 적어 주세요. 예: 2026.NN ~ 현재 · 직함 -->
-메이커 스쿨(학습), 키트·부품 스토어, 커뮤니티, 보호자 연결을 한 곳에서 제공하는 교육 플랫폼입니다.
 
-**Stack** · Python(FastAPI) · PostgreSQL 17 · React/TypeScript · Docker · Nginx · AWS · GitHub Actions · Terraform
+#### 금융권 · 데이터 엔지니어 / 웹 개발 (현재)
+<!-- 회사명과 재직 기간은 여기에 직접 적어 주세요. 공개 가능 여부는 회사 보안 규정을 먼저 확인하세요. -->
+**Stack** · Kafka · Flink · Elasticsearch/OpenSearch · Logstash · MySQL · Spring Boot · React · Nginx
 
-**한 일**
-- **운영 환경 구축과 이전**: 기존 호스팅 플랫폼 의존을 걷어내고 AWS(EC2 + RDS)에서 직접 운영하는 구조로 전환했습니다. Terraform(IaC)기반으로 인프라 일관성을 유지 중입니다.
-- **백엔드 설계**: 헥사고날 구조(ADR)로 계층 경계를 `import-linter`로 CI에서 강제하고, 권한은 PostgreSQL RLS와 유스케이스로 이중화했습니다.
-- **안전한 배포 파이프라인**: `main` 병합이 곧 배포이고, GitHub Actions OIDC로 장기 키 없이 AWS에 접근합니다. 이미지는 digest로 배포하고, 마이그레이션은 additive 여부를 자동 판정하며 사전 스냅샷을 뜹니다. 실패하면 자동으로 이전 버전으로 되돌립니다.
-- **저장소 분리와 계약 관리**: 백엔드, 프런트, 인프라를 나누고 OpenAPI 스냅샷으로 API 계약을 CI에서 검증합니다.
-- **테스트**: pgTAP(DB 권한 계약), 백엔드 단위 테스트 1,900+개, 프런트 1,000+개, Playwright E2E, 로컬에서 CI 전체를 재현하는 Local CI.
-- **퍼널 분석 (방문 → 상품 조회 → 쿠팡 이동)**: 사이트 방문, 상품 페이지 조회, 쿠팡 이동 클릭을 날짜별로 집계하고 관리자 화면에서 단계별 수치와 상품 조회 대비 쿠팡 이동 비율, 유입 경로(직접·검색·SNS), 많이 본 페이지·상품을 볼 수 있게 했습니다.
+- **미래에셋생명 CPM 구축 기술 지원 (진행 중)**: Kafka · Flink · OpenSearch 기반 CPM의 구축 기술을 지원하고 있습니다.
+- **농협 NEO 프로젝트 CPM 구축 (2027.01 투입 예정)**: 개발계 · 운영계 환경 구축과 데이터 파이프라인(수집 → Kafka → Flink → OpenSearch) 구성을 담당할 예정입니다.
+
+#### 프리랜서 · 루멘타보 (메이커 교육 플랫폼)
+<!-- 기간은 여기에 직접 적어 주세요. -->
+**Stack** · FastAPI · PostgreSQL 17 · React/TypeScript · Docker · AWS · Terraform · GitHub Actions
+
+- **운영 환경과 배포**: AWS(EC2 + RDS)에서 직접 운영하는 구조로 전환하고, `main` 병합이 곧 배포되는 파이프라인을 만들었습니다. OIDC로 장기 키 없이 접근하고, digest 배포, 마이그레이션 사전 스냅샷, 실패 시 자동 롤백을 갖췄습니다.
+- **백엔드 설계**: 헥사고날 구조로 계층 경계를 CI에서 강제하고, 권한은 PostgreSQL RLS와 유스케이스로 이중화했습니다.
+- **테스트**: pgTAP(DB 권한 계약), 백엔드 1,900+개와 프런트 1,000+개 테스트, Playwright E2E, CI 전체를 로컬에서 재현하는 Local CI.
+- **퍼널 분석 (방문 → 상품 조회 → 쿠팡 이동)**: 식별자 없이 일별 숫자만 저장해 단계별 수치와 전환 비율, 유입 경로를 관리자 화면에 제공했습니다. 추적 거부(DNT·GPC)를 존중하고, 개인정보처리방침과 코드의 일치를 테스트로 검증합니다.
 
 ### 🦾 Skills
+
+**🗄️ Data & Streaming**
+
+![kafka](https://img.shields.io/badge/kafka-231F20.svg?&style=for-the-badge&logo=apachekafka&logoColor=white)
+![flink](https://img.shields.io/badge/flink-E6526F.svg?&style=for-the-badge&logo=apacheflink&logoColor=white)
+![elasticsearch](https://img.shields.io/badge/elasticsearch-005571.svg?&style=for-the-badge&logo=elasticsearch&logoColor=white)
+![opensearch](https://img.shields.io/badge/opensearch-005EB8.svg?&style=for-the-badge&logo=opensearch&logoColor=white)
+![logstash](https://img.shields.io/badge/logstash-005571.svg?&style=for-the-badge&logo=logstash&logoColor=white)
+![postgresql](https://img.shields.io/badge/postgresql-4169E1.svg?&style=for-the-badge&logo=postgresql&logoColor=white)
+![mysql](https://img.shields.io/badge/mysql-4479A1.svg?&style=for-the-badge&logo=mysql&logoColor=white)
+
 **🧑‍💻 Languages and Frameworks**
+
 ![java](https://img.shields.io/badge/java-ffffff.svg?&style=for-the-badge&logo=openjdk&logoColor=black)
 ![spring](https://img.shields.io/badge/spring-6DB33F.svg?&style=for-the-badge&logo=spring&logoColor=white)
 ![JPA](https://img.shields.io/badge/JPA-F05032.svg?&style=for-the-badge&logo=Hibernate&logoColor=white)
@@ -46,39 +61,27 @@
 ![typescript](https://img.shields.io/badge/typescript-3178C6.svg?&style=for-the-badge&logo=typescript&logoColor=white)
 ![react](https://img.shields.io/badge/react-61DAFB.svg?&style=for-the-badge&logo=react&logoColor=black)
 
-**🗄️ Data**
-![postgresql](https://img.shields.io/badge/postgresql-4169E1.svg?&style=for-the-badge&logo=postgresql&logoColor=white)
-![mysql](https://img.shields.io/badge/mysql-4479A1.svg?&style=for-the-badge&logo=mysql&logoColor=white)
-![elasticsearch](https://img.shields.io/badge/elasticsearch-005571.svg?&style=for-the-badge&logo=elasticsearch&logoColor=white)
-![kafka](https://img.shields.io/badge/kafka-231F20.svg?&style=for-the-badge&logo=apachekafka&logoColor=white) 
-![logstash](https://img.shields.io/badge/logstash-005571.svg?&style=for-the-badge&logo=logstash&logoColor=white)
-
 **🛠️ Infra and Tools**
 
-![AWS](https://img.shields.io/badge/AWS-FF9900.svg?&style=for-the-badge)
+![linux](https://img.shields.io/badge/linux-FCC624.svg?&style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-007ACC.svg?&style=for-the-badge&logo=Docker&logoColor=white)
 ![nginx](https://img.shields.io/badge/nginx-009639.svg?&style=for-the-badge&logo=nginx&logoColor=white)
-![linux](https://img.shields.io/badge/linux-FCC624.svg?&style=for-the-badge&logo=linux&logoColor=black)
-![githubactions](https://img.shields.io/badge/GitHub%20Actions-2088FF.svg?&style=for-the-badge&logo=githubactions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900.svg?&style=for-the-badge)
 ![terraform](https://img.shields.io/badge/terraform-844FBA.svg?&style=for-the-badge&logo=terraform&logoColor=white)
+![githubactions](https://img.shields.io/badge/GitHub%20Actions-2088FF.svg?&style=for-the-badge&logo=githubactions&logoColor=white)
 ![git](https://img.shields.io/badge/git-F05032.svg?&style=for-the-badge&logo=git&logoColor=white)
 ![github](https://img.shields.io/badge/github-181717.svg?&style=for-the-badge&logo=github&logoColor=white)
 
 ### 🎓 Certifications
-![정보처리기사](https://img.shields.io/badge/%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EA%B8%B0%EC%82%AC-Engineer%20Information%20Processing-0A66C2?style=for-the-badge)
-![ADsP](https://img.shields.io/badge/ADsP-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D%20%EC%A4%80%EC%A0%84%EB%AC%B8%EA%B0%80-00875A?style=for-the-badge)
-![리눅스마스터 2급](https://img.shields.io/badge/%EB%A6%AC%EB%88%85%EC%8A%A4%EB%A7%88%EC%8A%A4%ED%84%B0-2%EA%B8%89-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![SQLD](https://img.shields.io/badge/SQLD-SQL%20%EA%B0%9C%EB%B0%9C%EC%9E%90-E3702D?style=for-the-badge)
-![Elastic Certified Engineer](https://img.shields.io/badge/Elastic-Certified%20Engineer-005571?style=for-the-badge&logo=elastic&logoColor=white)
 
 | 자격증 | 발급 기관 |
 |---|---|
-| 정보처리기사 | 한국산업인력공단 |
-| ADsP | 한국데이터산업진흥원 |
-| 리눅스마스터 2급 | 한국정보통신진흥협회 |
-| SQLD | 한국데이터산업진흥원 |
-| Elastic Certified Engineer | Elastic |
-<!-- 취득일을 표에 추가하고 싶으면 열을 하나 더 만드세요. -->
+| **Elastic Certified Engineer** | Elastic |
+| **정보처리기사** | 한국산업인력공단 |
+| **SQLD** (SQL 개발자) | 한국데이터산업진흥원 |
+| **ADsP** (데이터분석 준전문가) | 한국데이터산업진흥원 |
+| **리눅스마스터 2급** | 한국정보통신진흥협회 |
+<!-- 취득일 열을 추가하고 싶으면 표에 열을 하나 더 만드세요. -->
 
 <!-- Footer -->
 
