@@ -27,8 +27,6 @@
 <!-- 회사명과 재직 기간은 여기에 직접 적어 주세요. 공개 가능 여부는 회사 보안 규정을 먼저 확인하세요. -->
 **Stack** · Kafka · Flink · Elasticsearch/OpenSearch · Logstash · MySQL · Spring Boot · React · Nginx
 
-- **미래에셋생명 CPM 구축 기술 지원 (진행 중)**: Kafka · Flink · OpenSearch 기반 CPM의 구축 기술을 지원하고 있습니다.
-- **농협 NEO 프로젝트 CPM 구축 (2027.01 투입 예정)**: 개발계 · 운영계 환경 구축과 데이터 파이프라인(수집 → Kafka → Flink → OpenSearch) 구성을 담당할 예정입니다.
 
 #### 프리랜서 · 루멘타보 (메이커 교육 플랫폼)
 <!-- 기간은 여기에 직접 적어 주세요. -->
