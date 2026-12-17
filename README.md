@@ -23,7 +23,7 @@
 
 ### 🏢 Experience
 
-#### 금융권 · 데이터 엔지니어 / 웹 개발 (2026.09 ~ 현재)
+#### 금융권 모니터링(CPM) · 데이터 엔지니어 / 웹 개발 (2026.09 ~ 현재)
 <!-- 회사명과 재직 기간은 여기에 직접 적어 주세요. 공개 가능 여부는 회사 보안 규정을 먼저 확인하세요. -->
 **Stack** · Kafka · Flink · Elasticsearch/OpenSearch · Logstash · MySQL · Spring Boot · React · Nginx
 
